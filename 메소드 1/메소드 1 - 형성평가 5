@@ -1,0 +1,45 @@
+import java.util.Scanner;
+
+public class Main {
+    // 각 학생의 세 과목 점수와 학생별 총점을 출력하는 메서드
+    static void printStudentScores(int[][] scores) {
+        for (int i = 0; i < 3; i++) {
+            int studentSum = 0;
+            for (int j = 0; j < 3; j++) {
+                System.out.print(scores[i][j] + " ");
+                studentSum += scores[i][j];
+            }
+            System.out.println(studentSum);
+        }
+    }
+
+    // 과목별 총점과 전체 총점을 출력하는 메서드
+    static void printSubjectTotals(int[][] scores) {
+        int totalSum = 0;
+        for (int j = 0; j < 3; j++) {
+            int subjectSum = 0;
+            for (int i = 0; i < 3; i++) {
+                subjectSum += scores[i][j];
+            }
+            System.out.print(subjectSum + " ");
+            totalSum += subjectSum;
+        }
+        System.out.println(totalSum);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[][] scores = new int[3][3];
+
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                scores[i][j] = sc.nextInt();
+            }
+        }
+
+        printStudentScores(scores);
+        printSubjectTotals(scores);
+
+        sc.close();
+    }
+}
