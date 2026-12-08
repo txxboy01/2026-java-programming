@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[] arr = new int[5];
+
+        // 5개의 정수 입력
+        for (int i = 0; i < 5; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        // 첫 번째(0), 세 번째(2), 다섯 번째(4) 정수 합 출력
+        System.out.println(arr[0] + arr[2] + arr[4]);
+        
+        sc.close();
+    }
+}
