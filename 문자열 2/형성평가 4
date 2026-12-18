@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class Main {
+    public static String removeChar(String text, String target) {
+        // TODO: target과 같은 글자를 모두 제거한 문자열을 반환하시오.
+        
+        return "";
+    }
+
+    public static boolean isPalindromeAfterRemoval(String text, String target) {
+        // TODO: removeChar의 반환값을 이용하여 회문인지 판정하시오.
+        
+        return false;
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();
+        sc.nextLine();
+        for (int tc = 0; tc < t; tc++) {
+            String text = sc.nextLine();
+            String target = sc.nextLine();
+            System.out.println(isPalindromeAfterRemoval(text, target));
+        }
+        sc.close();
+    }
+}
