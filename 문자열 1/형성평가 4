@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String word = sc.next();
+        char target = sc.next().charAt(0);
+
+        int pos = word.indexOf(target);
+        if (pos != -1) {
+            System.out.println(pos);
+        } else {
+            System.out.println("No");
+        }
+
+        sc.close();
+    }
+}
